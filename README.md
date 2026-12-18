@@ -35,15 +35,21 @@
 - [Clean Messy CSV Excel JSON Data & Reusable Python Script (`$30`)](https://kwork.com/scripting/55848644/clean-messy-csv-excel-json-data-and-write-a-reusable-python-script)
 - [Write OpenAPI Swagger API Docs & Clean Static HTML Documentation (`$40`)](https://kwork.com/it-support/55848649/write-openapi-swagger-api-docs-and-clean-static-html-documentation)
 
-### Digital Code Kits (Instant Download via Gumroad)
+### Digital Code Kits (Instant Download via Gumroad — Use Code `LAUNCH40` for 40% Off)
 
-- [Cloudflare D1 + Telegram Lead Hub — Serverless Form Backend Kit (`$19`)](https://lukhachy.gumroad.com/l/spgln)
-- [PureJS Offline ISO SVG QR & Multi-Currency A4 Invoice Kit (`$14`)](https://lukhachy.gumroad.com/l/tgndhb)
+| Kit | Regular Price | Early Bird (`LAUNCH40`) | Instant Checkout |
+| --- | --- | --- | --- |
+| **Google Sheets & Apps Script E-Commerce Automation Pack** (`4` LockService Modules) | `$5` | **`$3.00`** | [Get Pack](https://lukhachy.gumroad.com/l/cxnlous/LAUNCH40) |
+| **Messy CSV, Excel & JSON Cleaner + Quarantine CLI & Web Kit** | `$7` | **`$4.20`** | [Get Kit](https://lukhachy.gumroad.com/l/wbrrrz/LAUNCH40) |
+| **PureJS Offline ISO SVG QR & Multi-Currency A4 Invoice Kit** | `$14` | **`$8.40`** | [Get Kit](https://lukhachy.gumroad.com/l/tgndhb/LAUNCH40) |
+| **Cloudflare D1 + Telegram Lead Hub — Serverless Form Backend Kit** | `$19` | **`$11.40`** | [Get Kit](https://lukhachy.gumroad.com/l/spgln/LAUNCH40) |
 
 ---
 
-## Live Shipped Engineering Work & Open-Source Contributions
+## Live Interactive Free Tools & Open-Source Work
 
+- **CSV & JSON Quarantine Lite (Free Browser Tool):** [lukhachyaros.github.io/csv-json-quarantine-lite](https://lukhachyaros.github.io/csv-json-quarantine-lite/) · [Source](https://github.com/lukhachyaros/csv-json-quarantine-lite)
+- **Apps Script + Telegram LockService Starter (Free Generator):** [lukhachyaros.github.io/apps-script-telegram-webhook-starter](https://lukhachyaros.github.io/apps-script-telegram-webhook-starter/) · [Source](https://github.com/lukhachyaros/apps-script-telegram-webhook-starter)
 - **Yaros Studio (Cloudflare Workers + D1):** Live bilingual web suite with 7 zero-login utilities ([CSV/JSON/SQL Tool](https://yaros-studio.lukhachyaros.workers.dev/tools/freelance-data.html), [A4 PDF Invoice Builder](https://yaros-studio.lukhachyaros.workers.dev/tools/invoice.html), [SaaS Webhook Simulator](https://yaros-studio.lukhachyaros.workers.dev/demos/saas-launch.html)) — [yaros-smb-toolkit](https://github.com/lukhachyaros/yaros-smb-toolkit)
 - **Base Mainnet Escrow Task Board (`siccfo/sic-escrow` PR #103):** Zero-dependency Multicall3 batched JSON-RPC dashboard with automated unit + live RPC tests — [Live Pages Preview](https://lukhachyaros.github.io/sic-escrow/examples/task-board/) · [Pull Request #103](https://github.com/siccfo/sic-escrow/pull/103)
 - **Responsive Brand & Mobile Viewport Fix (`iii123iii/Crystal-PDF` PR #157):** Restored Tailwind `brand` tokens, sticky-safe `overflow-x-clip`, and 320px/24px accessibility responsiveness verified by Vitest & Vite build — [Pull Request #157](https://github.com/iii123iii/Crystal-PDF/pull/157)
