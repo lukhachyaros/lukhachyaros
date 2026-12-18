@@ -35,6 +35,11 @@
 - [Clean Messy CSV Excel JSON Data & Reusable Python Script (`$30`)](https://kwork.com/scripting/55848644/clean-messy-csv-excel-json-data-and-write-a-reusable-python-script)
 - [Write OpenAPI Swagger API Docs & Clean Static HTML Documentation (`$40`)](https://kwork.com/it-support/55848649/write-openapi-swagger-api-docs-and-clean-static-html-documentation)
 
+### Digital Code Kits (Instant Download via Gumroad)
+
+- [Cloudflare D1 + Telegram Lead Hub — Serverless Form Backend Kit (`$19`)](https://lukhachy.gumroad.com/l/spgln)
+- [PureJS Offline ISO SVG QR & Multi-Currency A4 Invoice Kit (`$14`)](https://lukhachy.gumroad.com/l/tgndhb)
+
 ---
 
 ## Live Shipped Engineering Work & Open-Source Contributions
